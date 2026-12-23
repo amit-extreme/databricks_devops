@@ -1,4 +1,8 @@
 # Databricks notebook source
+# /// script
+# [tool.databricks.environment]
+# environment_version = "6"
+# ///
 # MAGIC %md
 # MAGIC # Fetch customer records
 # MAGIC Read the customer CSV files from the Unity Catalog volume.
@@ -20,3 +24,8 @@ customers_df = (
 )
 
 display(customers_df)
+
+# COMMAND ----------
+
+# MAGIC %sql
+# MAGIC SELECT '100$'
